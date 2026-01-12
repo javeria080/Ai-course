@@ -1,0 +1,9 @@
+mean_radius,mean_texture,mean_area,mean_smoothness,diagnosis
+17.99,10.38,122.8,0.118,malignant
+13.54,14.36,87.46,0.102,benign
+20.57,17.77,132.9,0.084,malignant
+12.45,15.7,82.57,0.107,benign
+18.25,19.98,119.2,0.122,malignant
+14.7,13.2,92.5,0.098,benign
+15.3,16,102.4,0.101,benign
+21,20.5,134.6,0.089,malignant

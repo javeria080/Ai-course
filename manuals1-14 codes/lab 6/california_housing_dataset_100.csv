@@ -1,0 +1,101 @@
+resident_id,first_name,last_name,full_name,age,gender,household_size,num_bedrooms,num_bathrooms,property_type,ownership_status,employment_status,annual_household_income,credit_score,num_vehicles,pets,year_built,last_renovation_year,city,county,zip_code,latitude,longitude,median_house_value,monthly_rent_or_mortgage,receives_housing_assistance,record_created
+CAH-1001,Casey,Garcia,Casey Garcia,53,Male,2,2,1,Single-Family,Own (paid off),Employed full-time,85235,626,3,Yes,1975,,San Diego,San Diego County,92101,32.735514,-117.177075,689753,3684,No,11/28/2025
+CAH-1002,Jordan,Moore,Jordan Moore,30,Female,3,5,2,Single-Family,Rent,Retired,24777,796,2,No,1990,,San Jose,Santa Clara County,95101,37.365507,-121.837778,1484765,5922,No,11/28/2025
+CAH-1003,Quinn,Taylor,Quinn Taylor,38,Female,3,2,2,Single-Family,Own (paid off),Employed part-time,30775,695,1,No,2007,,Los Angeles,Los Angeles County,90001,34.082705,-118.253584,702504,3711,No,11/28/2025
+CAH-1004,Sam,Davis,Sam Davis,81,Female,6,4,1.5,Apartment,Own (mortgage),Student,8428,771,3,Yes,1917,,San Francisco,San Francisco County,94102,37.800478,-122.38329,1240036,5289,No,11/28/2025
+CAH-1005,Rowan,Johnson,Rowan Johnson,67,Female,5,4,3,Apartment,Rent,Employed full-time,93732,734,2,Yes,1958,,Bakersfield,Kern County,93301,35.399496,-119.017932,283101,1041,No,11/28/2025
+CAH-1006,Shawn,Clark,Shawn Clark,43,Male,3,2,3,Single-Family,Own (paid off),Unemployed,10597,630,0,No,1968,,San Diego,San Diego County,92101,32.731675,-117.116415,692840,3299,No,11/28/2025
+CAH-1007,Jamie,Harris,Jamie Harris,43,Non-binary,3,4,2,Townhouse,Rent,Unemployed,8645,666,1,No,1900,,San Jose,Santa Clara County,95101,37.29494,-121.933159,1118605,3957,No,11/28/2025
+CAH-1008,Devin,Davis,Devin Davis,34,Non-binary,5,5,2.5,Condo,Rent,Unemployed,9647,689,3,No,1906,,Los Angeles,Los Angeles County,90001,34.042462,-118.25977,1264859,4045,No,11/28/2025
+CAH-1009,Quinn,Martinez,Quinn Martinez,72,Male,3,4,1.5,Single-Family,Own (mortgage),Retired,15169,703,0,No,2008,,Oakland,Alameda County,94601,37.802964,-122.299725,921999,3807,No,11/28/2025
+CAH-1010,Pat,Wilson,Pat Wilson,76,Female,4,5,2.5,Condo,Own (mortgage),Employed part-time,32872,608,1,Yes,1965,,San Francisco,San Francisco County,94102,37.784404,-122.401879,1394767,5874,No,11/28/2025
+CAH-1011,Cameron,Sanchez,Cameron Sanchez,23,Non-binary,1,4,3,Apartment,Rent,Employed part-time,34245,676,2,No,2018,,Los Angeles,Los Angeles County,90001,34.048029,-118.193855,1222407,3635,No,11/28/2025
+CAH-1012,Skyler,Martinez,Skyler Martinez,62,Male,2,3,2,Condo,Own (mortgage),Retired,43991,648,1,Yes,2013,2014,San Diego,San Diego County,92101,32.692935,-117.150617,956599,4137,No,11/28/2025
+CAH-1013,Skyler,White,Skyler White,80,Female,1,1,2.5,Apartment,Own (mortgage),Self-employed,141268,621,3,No,1914,,Bakersfield,Kern County,93301,35.326903,-119.031778,257294,1191,Yes,11/28/2025
+CAH-1014,Chris,Smith,Chris Smith,63,Male,6,2,1,Apartment,Rent,Unemployed,15827,652,1,No,1942,,Sacramento,Sacramento County,94203,38.54752,-121.474272,428857,1256,No,11/28/2025
+CAH-1015,Jamie,Martin,Jamie Martin,62,Female,2,2,1,Condo,Own (mortgage),Self-employed,47724,751,0,No,1933,1955,Sacramento,Sacramento County,94203,38.535426,-121.484743,422223,2158,No,11/28/2025
+CAH-1016,Shawn,Lee,Shawn Lee,67,Non-binary,2,3,1,Townhouse,Own (mortgage),Retired,40064,584,2,No,1984,,Bakersfield,Kern County,93301,35.354228,-119.027861,295975,1316,No,11/28/2025
+CAH-1017,Avery,Moore,Avery Moore,40,Non-binary,5,3,2.5,Single-Family,Own (mortgage),Employed part-time,27136,724,3,No,1965,,San Francisco,San Francisco County,94102,37.753279,-122.403015,1382969,5775,No,11/28/2025
+CAH-1018,Cameron,Anderson,Cameron Anderson,46,Male,2,1,1,Condo,Rent,Retired,31035,613,3,Yes,1918,,San Francisco,San Francisco County,94102,37.802742,-122.447516,1211375,4567,No,11/28/2025
+CAH-1019,Blake,Miller,Blake Miller,33,Female,2,4,3,Apartment,Rent,Unemployed,14753,702,3,No,1995,,Long Beach,Los Angeles County,90802,33.746019,-118.218976,886254,3421,No,11/28/2025
+CAH-1020,Cameron,Wilson,Cameron Wilson,74,Male,6,3,1.5,Apartment,Own (mortgage),Retired,32631,658,2,No,1953,,Oakland,Alameda County,94601,37.793348,-122.24412,1037013,4227,No,11/28/2025
+CAH-1021,Elliot,Moore,Elliot Moore,79,Male,3,3,2.5,Townhouse,Own (mortgage),Student,8598,669,3,No,1949,,San Diego,San Diego County,92101,32.749751,-117.119146,1049214,5005,No,11/28/2025
+CAH-1022,Elliot,Sanchez,Elliot Sanchez,21,Male,6,4,1.5,Townhouse,Own (mortgage),Self-employed,79476,637,3,Yes,2021,,San Francisco,San Francisco County,94102,37.771931,-122.394498,1182001,6306,No,11/28/2025
+CAH-1023,Jordan,Smith,Jordan Smith,21,Male,2,1,3,Condo,Own (mortgage),Unemployed,14666,619,2,Yes,1977,,San Diego,San Diego County,92101,32.762172,-117.20029,583395,2608,No,11/28/2025
+CAH-1024,Pat,Moore,Pat Moore,43,Male,5,2,1,Apartment,Rent,Retired,36179,708,0,No,1943,,Long Beach,Los Angeles County,90802,33.730654,-118.147621,737963,2908,No,11/28/2025
+CAH-1025,Avery,Brown,Avery Brown,84,Non-binary,3,5,3,Townhouse,Own (mortgage),Student,8702,665,3,No,1985,,Los Angeles,Los Angeles County,90001,34.051631,-118.261199,1099497,4979,No,11/28/2025
+CAH-1026,Skyler,Clark,Skyler Clark,53,Non-binary,1,5,1.5,Single-Family,Own (mortgage),Unemployed,11675,746,3,Yes,1902,,San Jose,Santa Clara County,95101,37.32864,-121.911969,1385259,6300,No,11/28/2025
+CAH-1027,Chris,Jackson,Chris Jackson,60,Female,6,4,2,Apartment,Own (mortgage),Employed full-time,98865,720,3,Yes,1975,2023,Irvine,Orange County,92602,33.6629,-117.866447,947858,4129,No,11/28/2025
+CAH-1028,Alex,Harris,Alex Harris,34,Female,1,1,3,Apartment,Own (paid off),Employed part-time,39567,664,2,Yes,1906,,San Francisco,San Francisco County,94102,37.807112,-122.429329,896003,4390,Yes,11/28/2025
+CAH-1029,Riley,Sanchez,Riley Sanchez,56,Male,2,1,3,Townhouse,Own (paid off),Retired,25143,692,3,Yes,1979,1982,San Francisco,San Francisco County,94102,37.819659,-122.448621,955162,4720,No,11/28/2025
+CAH-1030,Morgan,Harris,Morgan Harris,27,Male,1,4,2.5,Townhouse,Own (mortgage),Employed part-time,24932,668,1,Yes,1969,,Sacramento,Sacramento County,94203,38.614263,-121.537259,467839,2089,No,11/28/2025
+CAH-1031,Elliot,Anderson,Elliot Anderson,74,Male,4,3,2.5,Apartment,Own (mortgage),Unemployed,10937,709,1,No,2007,,Irvine,Orange County,92602,33.638623,-117.800873,978318,4822,No,11/28/2025
+CAH-1032,Morgan,Sanchez,Morgan Sanchez,73,Non-binary,4,1,2.5,Apartment,Own (mortgage),Self-employed,172062,652,2,No,1951,,Long Beach,Los Angeles County,90802,33.728906,-118.21846,533212,2715,No,11/28/2025
+CAH-1033,Alex,Harris,Alex Harris,77,Female,1,2,3,Apartment,Own (paid off),Unemployed,15585,643,2,Yes,1989,,Los Angeles,Los Angeles County,90001,34.099515,-118.232813,761361,3246,No,11/28/2025
+CAH-1034,Blake,Jackson,Blake Jackson,29,Male,1,4,1,Condo,Own (mortgage),Student,4363,685,3,Yes,1970,,San Jose,Santa Clara County,95101,37.380387,-121.885476,1382076,7209,No,11/28/2025
+CAH-1035,Avery,Thomas,Avery Thomas,82,Female,1,3,2,Townhouse,Rent,Unemployed,12404,709,3,No,2011,,Irvine,Orange County,92602,33.672897,-117.790899,954666,3138,No,11/28/2025
+CAH-1036,Pat,Moore,Pat Moore,37,Female,1,2,3,Apartment,Rent,Unemployed,7720,690,2,No,2009,,Long Beach,Los Angeles County,90802,33.807338,-118.24011,579157,2135,No,11/28/2025
+CAH-1037,Cameron,Johnson,Cameron Johnson,73,Male,6,1,2.5,Condo,Own (paid off),Employed full-time,70824,635,1,Yes,1910,,Irvine,Orange County,92602,33.702913,-117.826733,836942,3651,No,11/28/2025
+CAH-1038,Quinn,Wilson,Quinn Wilson,19,Female,3,5,1.5,Single-Family,Own (mortgage),Self-employed,85755,645,2,No,1989,,Oakland,Alameda County,94601,37.781848,-122.264507,1117292,5648,Yes,11/28/2025
+CAH-1039,Rowan,Thompson,Rowan Thompson,54,Male,5,3,1.5,Condo,Own (paid off),Student,13656,717,0,No,1982,,Long Beach,Los Angeles County,90802,33.723436,-118.207214,656474,3464,No,11/28/2025
+CAH-1040,Avery,Brown,Avery Brown,43,Male,5,3,3,Apartment,Rent,Self-employed,135501,697,1,No,1992,2017,Fresno,Fresno County,93650,36.69683,-119.797643,298908,908,No,11/28/2025
+CAH-1041,Skyler,Sanchez,Skyler Sanchez,66,Non-binary,3,1,1.5,Townhouse,Own (mortgage),Retired,27432,734,3,No,1938,,San Francisco,San Francisco County,94102,37.738878,-122.374774,995485,4693,Yes,11/28/2025
+CAH-1042,Blake,Martinez,Blake Martinez,67,Female,3,5,2.5,Condo,Rent,Student,3958,537,0,No,1927,,San Jose,Santa Clara County,95101,37.373745,-121.926365,1396553,4995,No,11/28/2025
+CAH-1043,Chris,Smith,Chris Smith,68,Female,2,1,2.5,Single-Family,Own (paid off),Student,4529,711,1,Yes,1918,2018,Los Angeles,Los Angeles County,90001,34.029927,-118.195297,914183,4369,No,11/28/2025
+CAH-1044,Casey,Garcia,Casey Garcia,34,Male,3,2,3,Apartment,Own (mortgage),Self-employed,97038,690,0,No,1928,,Bakersfield,Kern County,93301,35.353463,-119.004366,227488,1228,No,11/28/2025
+CAH-1045,Avery,Lee,Avery Lee,80,Non-binary,4,1,1,Apartment,Own (paid off),Employed full-time,42325,725,3,No,1967,,Bakersfield,Kern County,93301,35.383843,-119.058782,272339,1416,No,11/28/2025
+CAH-1046,Blake,Davis,Blake Davis,73,Female,2,4,2,Townhouse,Own (mortgage),Student,4364,722,1,No,1960,,San Francisco,San Francisco County,94102,37.734223,-122.459744,1577546,8117,No,11/28/2025
+CAH-1047,Elliot,Harris,Elliot Harris,60,Non-binary,1,4,2,Townhouse,Rent,Student,4759,682,1,Yes,1961,,Fresno,Fresno County,93650,36.772337,-119.800344,397815,1438,No,11/28/2025
+CAH-1048,Blake,Clark,Blake Clark,21,Non-binary,6,3,1,Condo,Own (mortgage),Self-employed,134572,668,3,Yes,1994,,San Francisco,San Francisco County,94102,37.799511,-122.447887,1277671,5762,No,11/28/2025
+CAH-1049,Sam,Sanchez,Sam Sanchez,28,Male,2,2,3,Single-Family,Own (paid off),Self-employed,83222,715,1,No,1914,,San Francisco,San Francisco County,94102,37.753225,-122.401551,1193583,5908,Yes,11/28/2025
+CAH-1050,Pat,Clark,Pat Clark,25,Male,2,3,1.5,Condo,Rent,Self-employed,110563,665,2,Yes,2010,,Oakland,Alameda County,94601,37.756274,-122.228984,1007462,3643,No,11/28/2025
+CAH-1051,Avery,Anderson,Avery Anderson,32,Female,1,3,1.5,Townhouse,Rent,Self-employed,47157,703,2,No,1928,,San Francisco,San Francisco County,94102,37.775948,-122.457997,1325254,5353,No,11/28/2025
+CAH-1052,Riley,Miller,Riley Miller,31,Male,3,2,1.5,Condo,Rent,Student,9228,713,2,No,1980,,Long Beach,Los Angeles County,90802,33.726929,-118.199479,644789,2083,Yes,11/28/2025
+CAH-1053,Shawn,Johnson,Shawn Johnson,57,Female,4,1,1,Apartment,Rent,Employed full-time,41712,676,0,Yes,2003,,Fresno,Fresno County,93650,36.748301,-119.786963,319434,1104,No,11/28/2025
+CAH-1054,Sam,Johnson,Sam Johnson,82,Non-binary,2,1,1.5,Townhouse,Rent,Retired,35463,684,3,No,1986,,Fresno,Fresno County,93650,36.694391,-119.827649,289264,938,No,11/28/2025
+CAH-1055,Rowan,Martinez,Rowan Martinez,60,Male,5,2,2,Apartment,Rent,Student,8957,719,3,No,1942,1958,San Francisco,San Francisco County,94102,37.789502,-122.427059,1133677,3791,No,11/28/2025
+CAH-1056,Jamie,Thomas,Jamie Thomas,80,Male,2,2,1.5,Single-Family,Own (mortgage),Employed full-time,85716,743,2,No,1979,1987,Oakland,Alameda County,94601,37.769825,-122.303015,861710,4216,No,11/28/2025
+CAH-1057,Quinn,Smith,Quinn Smith,70,Female,6,2,2.5,Apartment,Rent,Unemployed,9600,742,3,No,1936,1984,Bakersfield,Kern County,93301,35.365166,-119.052494,246366,900,No,11/28/2025
+CAH-1058,Taylor,Thompson,Taylor Thompson,65,Non-binary,1,5,1,Apartment,Own (mortgage),Employed part-time,19245,749,3,No,2019,,Los Angeles,Los Angeles County,90001,34.041845,-118.256304,1054685,4387,No,11/28/2025
+CAH-1059,Sam,Lee,Sam Lee,60,Male,2,1,2,Townhouse,Own (paid off),Employed part-time,38364,805,0,Yes,2006,2010,Irvine,Orange County,92602,33.687377,-117.865381,741344,3303,Yes,11/28/2025
+CAH-1060,Avery,Clark,Avery Clark,76,Male,1,4,3,Single-Family,Own (paid off),Retired,29830,684,1,No,1923,,Bakersfield,Kern County,93301,35.420765,-119.061932,339502,1607,No,11/28/2025
+CAH-1061,Blake,Garcia,Blake Garcia,67,Female,1,4,2,Apartment,Rent,Self-employed,120217,753,2,Yes,1945,,San Diego,San Diego County,92101,32.748738,-117.142632,1144634,3997,No,11/28/2025
+CAH-1062,Riley,Johnson,Riley Johnson,76,Male,3,2,1,Condo,Rent,Self-employed,151364,614,1,Yes,2010,,Fresno,Fresno County,93650,36.715122,-119.757166,292434,991,No,11/28/2025
+CAH-1063,Pat,Thomas,Pat Thomas,41,Female,6,4,2,Apartment,Rent,Student,7317,680,2,No,1939,1996,Oakland,Alameda County,94601,37.771064,-122.276709,939697,3580,No,11/28/2025
+CAH-1064,Rowan,Jackson,Rowan Jackson,53,Non-binary,1,1,2.5,Apartment,Own (mortgage),Student,3315,681,0,No,1986,,Fresno,Fresno County,93650,36.732194,-119.829411,230871,1049,No,11/28/2025
+CAH-1065,Skyler,Miller,Skyler Miller,32,Male,6,2,2.5,Townhouse,Rent,Employed full-time,71187,699,0,No,2015,,Fresno,Fresno County,93650,36.754584,-119.766146,305999,995,No,11/28/2025
+CAH-1066,Morgan,Brown,Morgan Brown,64,Non-binary,2,1,1.5,Condo,Own (mortgage),Unemployed,7418,711,0,Yes,1950,2011,Oakland,Alameda County,94601,37.831316,-122.238766,597240,3202,No,11/28/2025
+CAH-1067,Quinn,Martin,Quinn Martin,84,Female,2,5,3,Condo,Rent,Employed part-time,17053,664,2,No,1928,1972,Sacramento,Sacramento County,94203,38.616193,-121.519339,616603,2210,No,11/28/2025
+CAH-1068,Drew,Clark,Drew Clark,29,Non-binary,6,2,3,Condo,Own (mortgage),Retired,44585,767,0,Yes,2021,,Irvine,Orange County,92602,33.676259,-117.812601,899293,4403,No,11/28/2025
+CAH-1069,Drew,Thompson,Drew Thompson,49,Non-binary,4,3,2.5,Single-Family,Own (paid off),Employed part-time,27991,635,2,No,1940,,San Diego,San Diego County,92101,32.741766,-117.159602,741376,3244,No,11/28/2025
+CAH-1070,Quinn,Miller,Quinn Miller,36,Male,1,3,2.5,Townhouse,Own (mortgage),Employed part-time,34682,676,3,Yes,2020,2023,Long Beach,Los Angeles County,90802,33.816769,-118.222186,724691,2984,No,11/28/2025
+CAH-1071,Devin,Anderson,Devin Anderson,19,Male,4,2,2,Apartment,Rent,Self-employed,96654,670,3,No,1935,2014,San Francisco,San Francisco County,94102,37.737766,-122.459732,1139135,4719,No,11/28/2025
+CAH-1072,Chris,Martinez,Chris Martinez,43,Non-binary,5,4,3,Single-Family,Own (mortgage),Employed part-time,48691,701,1,Yes,1978,,Oakland,Alameda County,94601,37.853462,-122.247168,882905,3976,No,11/28/2025
+CAH-1073,Blake,Thompson,Blake Thompson,56,Female,1,3,2,Single-Family,Rent,Retired,52218,711,1,No,1974,,Bakersfield,Kern County,93301,35.386203,-119.006726,350031,1074,No,11/28/2025
+CAH-1074,Taylor,Sanchez,Taylor Sanchez,32,Male,1,4,2,Townhouse,Own (mortgage),Student,4940,718,0,No,1966,1979,Fresno,Fresno County,93650,36.787612,-119.789263,342262,1828,No,11/28/2025
+CAH-1075,Blake,Thomas,Blake Thomas,63,Non-binary,6,3,3,Townhouse,Own (mortgage),Employed part-time,24595,778,3,Yes,1944,,Sacramento,Sacramento County,94203,38.543787,-121.476738,471179,2531,No,11/28/2025
+CAH-1076,Riley,Anderson,Riley Anderson,23,Female,6,1,2,Townhouse,Own (paid off),Student,7865,749,2,Yes,1978,,San Jose,Santa Clara County,95101,37.293277,-121.845782,801241,3496,Yes,11/28/2025
+CAH-1077,Sam,Thompson,Sam Thompson,30,Non-binary,2,1,3,Condo,Own (mortgage),Unemployed,11806,758,0,No,1911,1994,San Jose,Santa Clara County,95101,37.341715,-121.863988,1057200,5585,No,11/28/2025
+CAH-1078,Morgan,Smith,Morgan Smith,68,Female,2,3,1,Single-Family,Own (mortgage),Retired,36467,696,0,Yes,1993,,San Diego,San Diego County,92101,32.667108,-117.177389,807848,4007,No,11/28/2025
+CAH-1079,Rowan,Moore,Rowan Moore,72,Non-binary,3,1,2.5,Single-Family,Own (mortgage),Employed part-time,23972,631,3,No,2022,,Irvine,Orange County,92602,33.706888,-117.875356,859793,4286,Yes,11/28/2025
+CAH-1080,Casey,Martin,Casey Martin,57,Male,4,5,2,Single-Family,Own (paid off),Self-employed,78334,775,3,No,1977,,Bakersfield,Kern County,93301,35.41458,-118.992965,407970,2106,No,11/28/2025
+CAH-1081,Rowan,Johnson,Rowan Johnson,85,Female,5,3,1,Single-Family,Own (mortgage),Retired,43662,703,3,Yes,1926,2017,Long Beach,Los Angeles County,90802,33.729194,-118.192662,865077,4033,No,11/28/2025
+CAH-1082,Quinn,Sanchez,Quinn Sanchez,25,Non-binary,4,3,1,Townhouse,Own (mortgage),Employed full-time,109999,640,0,No,1907,,Long Beach,Los Angeles County,90802,33.723273,-118.202813,852843,4335,No,11/28/2025
+CAH-1083,Avery,Taylor,Avery Taylor,66,Female,4,4,1,Condo,Own (paid off),Self-employed,81590,688,3,No,2005,,Long Beach,Los Angeles County,90802,33.754716,-118.216135,986969,4963,Yes,11/28/2025
+CAH-1084,Avery,Clark,Avery Clark,20,Male,2,1,1,Single-Family,Own (mortgage),Student,9099,734,1,No,1996,,San Diego,San Diego County,92101,32.71609,-117.182174,810946,4085,No,11/28/2025
+CAH-1085,Rowan,Thomas,Rowan Thomas,48,Female,2,5,1.5,Townhouse,Own (mortgage),Employed full-time,90957,724,3,No,1906,,Bakersfield,Kern County,93301,35.355173,-119.027068,312926,1426,No,11/28/2025
+CAH-1086,Devin,Miller,Devin Miller,46,Female,6,2,2.5,Single-Family,Own (paid off),Unemployed,12453,672,0,No,2008,,Bakersfield,Kern County,93301,35.395758,-119.049652,254067,1260,No,11/28/2025
+CAH-1087,Jordan,Davis,Jordan Davis,45,Female,2,3,2,Single-Family,Own (mortgage),Employed part-time,18837,719,3,No,1983,,Sacramento,Sacramento County,94203,38.567564,-121.456119,488268,2506,No,11/28/2025
+CAH-1088,Sam,Davis,Sam Davis,65,Female,4,1,3,Condo,Rent,Employed full-time,90827,655,3,No,1931,1994,Fresno,Fresno County,93650,36.713533,-119.754941,320382,1185,No,11/28/2025
+CAH-1089,Morgan,Taylor,Morgan Taylor,39,Male,6,5,2.5,Condo,Rent,Retired,37552,615,0,No,1901,1928,Long Beach,Los Angeles County,90802,33.75742,-118.181916,970698,3561,No,11/28/2025
+CAH-1090,Devin,Garcia,Devin Garcia,18,Non-binary,5,4,1,Single-Family,Own (mortgage),Self-employed,93438,700,3,No,2016,,San Francisco,San Francisco County,94102,37.777339,-122.445303,1508993,6625,No,11/28/2025
+CAH-1091,Pat,Johnson,Pat Johnson,65,Female,4,5,1.5,Condo,Own (mortgage),Employed full-time,131504,724,3,Yes,1960,,San Diego,San Diego County,92101,32.673969,-117.126567,1100281,4948,No,11/28/2025
+CAH-1092,Casey,White,Casey White,23,Male,2,5,2.5,Apartment,Own (mortgage),Employed full-time,95991,710,1,No,1940,,Irvine,Orange County,92602,33.649019,-117.794431,1320182,7002,No,11/28/2025
+CAH-1093,Elliot,Miller,Elliot Miller,67,Non-binary,5,3,2.5,Condo,Rent,Student,10311,666,2,No,1978,,Fresno,Fresno County,93650,36.690763,-119.809767,395021,1385,No,11/28/2025
+CAH-1094,Pat,Jackson,Pat Jackson,41,Non-binary,5,4,1,Apartment,Rent,Student,5001,652,1,No,1940,,San Francisco,San Francisco County,94102,37.72542,-122.438573,1359312,4384,No,11/28/2025
+CAH-1095,Morgan,Jackson,Morgan Jackson,75,Non-binary,5,5,2.5,Single-Family,Own (mortgage),Self-employed,99230,628,0,No,1971,1986,Bakersfield,Kern County,93301,35.340258,-119.030627,311415,1387,No,11/28/2025
+CAH-1096,Jordan,Brown,Jordan Brown,73,Female,4,3,2.5,Single-Family,Own (mortgage),Employed part-time,37516,718,1,Yes,2021,,Irvine,Orange County,92602,33.672589,-117.79028,966328,4475,No,11/28/2025
+CAH-1097,Rowan,Martinez,Rowan Martinez,56,Female,5,2,2.5,Apartment,Own (mortgage),Unemployed,16539,732,1,Yes,1935,,San Francisco,San Francisco County,94102,37.818107,-122.44942,1438687,6176,No,11/28/2025
+CAH-1098,Alex,Martin,Alex Martin,44,Female,3,1,2.5,Townhouse,Own (mortgage),Self-employed,38136,787,0,Yes,1976,2006,Oakland,Alameda County,94601,37.807837,-122.22875,826454,3813,Yes,11/28/2025
+CAH-1099,Chris,Harris,Chris Harris,28,Male,2,3,1.5,Single-Family,Own (paid off),Student,9521,693,2,Yes,1995,2011,Irvine,Orange County,92602,33.703366,-117.854397,940151,4395,No,11/28/2025
+CAH-1100,Shawn,Martinez,Shawn Martinez,62,Male,4,1,2,Townhouse,Rent,Employed full-time,62666,695,3,Yes,1912,,Fresno,Fresno County,93650,36.694517,-119.832632,292764,851,No,11/28/2025
